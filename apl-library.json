@@ -1,0 +1,20 @@
+{
+  "name": "rust_demangler",
+  "package": "rust-demangler",
+  "version": "1.0.0",
+  "title": "مكتبة rust_demangler — مكتبة rust_demangler للغة APL للغة APL",
+  "description": "مكتبة rust_demangler للغة APL. كلمات عربية للغة APL تلف حزمة rust_demangler.",
+  "entry": "rust_demangler_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "rust-demangler"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "rust_demangler"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-rust_demangler"
+}
